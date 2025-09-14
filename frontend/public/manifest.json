@@ -1,0 +1,8 @@
+{
+  "short_name": "AI Workflow Builder",
+  "name": "AI Workflow Builder - Create and manage AI workflows",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#1976d2",
+  "background_color": "#ffffff"
+}
